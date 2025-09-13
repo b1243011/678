@@ -1,0 +1,21 @@
+{
+  "name": "lottery-app",
+  "version": "1.0.0",
+  "description": "抽籤系統範例 (Node + Express + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node db.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.18.2",
+    "express-basic-auth": "^1.2.0",
+    "express-session": "^1.17.3",
+    "helmet": "^7.0.0",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.0"
+  }
+}
